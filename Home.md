@@ -2,8 +2,8 @@ Welcome to the mopidy-pandora wiki!
 
 # Things to do:
 
-- [ ] Add double-click events for pause/stop and stop/stop
-- [ ] Use stop/stop double-click event to remove stations from profile
+- [x] Add double-click events for pause/stop and stop/stop
+- [x] Use stop/stop double-click event to remove stations from profile
 - [ ] PEP8 formatting: wrap text to 72 lines (rest to 79)?
 - [ ] Implement py2/3 cheat sheet http://python-future.org/compatible_idioms.html#
 - [x] Add ```__future__``` imports for 3.0
