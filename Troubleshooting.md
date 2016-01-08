@@ -1,5 +1,3 @@
-## Troubleshooting Guide
-
 These are the recommended steps to follow if you run into any issues using Mopidy-Pandora.
 
 ###1. Check the logs
